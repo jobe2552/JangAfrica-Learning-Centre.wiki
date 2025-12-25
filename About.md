@@ -1,0 +1,2 @@
+## About
+JangAfrica Learning Centre is a community-focused educational institution based in Gunjur, The Gambia, dedicated to providing quality academic support and practical digital skills training. The Centre equips young learners with essential ICT and learning competencies through accessible, hands-on instruction that supports personal growth, academic success, and future readiness, while contributing to community and national development.
